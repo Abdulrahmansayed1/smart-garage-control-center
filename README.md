@@ -6,6 +6,21 @@ An autonomous garage access system: a camera reads the license plate of the car 
 >
 > This repository publishes the **team's ESP32 firmware**, its build configuration and photos of the hardware. **My part of the project was the hardware wiring and part of the ESP32 firmware** (Abdulrahman Sayed Khalaf). The firmware here is the team's final version, not my work alone. The Android camera setup, the Python AI server and the web dashboard were other members' parts; they are described below so the firmware makes sense, but their code is not included here.
 
+## Team
+
+The ten members of the team, as listed in the project deck:
+
+1. Hamza Mohamed Mahmoud
+2. Mohamed Adel Ahmed Mohamed
+3. **Abdelrahman Sayed Khalafallah Kamel** (me: hardware wiring and part of the firmware)
+4. Maviel Emad Morris Ramzy
+5. Pierre Atef William Kamel
+6. Madonna Milad Adly Abdallah
+7. Jessica Atef Wahba Ibrahim
+8. Abdelrahman Moamen Mohamed Abdelfattah
+9. Sandy Mary Barsoum Kamel
+10. Heba Ahmed Madi
+
 ## Photos
 
 ![The team in the lab with the cardboard model](images/team-photo.jpg)
