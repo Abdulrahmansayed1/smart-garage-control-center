@@ -1,0 +1,7 @@
+# Local Wi-Fi credentials
+secrets.h
+
+# PlatformIO build output
+.pio/
+.pioenvs/
+.piolibdeps/
